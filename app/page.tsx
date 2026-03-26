@@ -410,7 +410,7 @@ export default function Home() {
                 partner will respond within 24 hours.
               </p>
               <a
-                href="https://wa.me/97150XXXXXXX"
+                href="https://wa.me/971585324519"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 px-6 py-3 bg-[#25D366] text-white font-semibold rounded hover:bg-[#20BD5A] transition-colors text-sm"
@@ -577,7 +577,7 @@ export default function Home() {
 
       {/* ═══ WHATSAPP FLOATING BUTTON ═══ */}
       <a
-        href="https://wa.me/97150XXXXXXX"
+        href="https://wa.me/971585324519"
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform"
