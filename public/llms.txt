@@ -1,0 +1,27 @@
+# Atlas Legal Group
+
+> DIFC-licensed legal counsel serving corporations, families, and investors across the Gulf and beyond.
+
+## About
+Atlas Legal Group is a full-service law firm based in the Dubai International Financial Centre (DIFC). Founded in 2009, the firm provides legal counsel across corporate law, real estate & property, employment & HR, commercial litigation, family law, and intellectual property.
+
+## Practice Areas
+- Corporate Law
+- Real Estate & Property
+- Employment & HR
+- Commercial Litigation
+- Family Law
+- Intellectual Property
+
+## Contact
+- Address: Gate Building, Level 15, DIFC, Dubai, UAE
+- Phone: +971 4 XXX XXXX
+- Email: info@atlaslegalgroup.ae
+- Website: https://atlas-legal.vercel.app
+
+## Key Facts
+- 50+ attorneys
+- 3,000+ cases handled
+- 18 jurisdictions served
+- 15+ years in Dubai
+- Licensed by the DIFC Courts
